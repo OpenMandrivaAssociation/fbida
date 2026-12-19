@@ -1,7 +1,7 @@
 Summary:	Collection of applications for viewing and editing images
 Name:		fbida
 Version:	2.14
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Graphics
 URL:		https://linux.bytesex.org/fbida/
